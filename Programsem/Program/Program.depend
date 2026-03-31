@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1774973243 source:c:\users\dr. babinszki\desktop\operativni sistemi\sminarski\programsem\program\main.c
+	<stdio.h>
+	<stdlib.h>
+
